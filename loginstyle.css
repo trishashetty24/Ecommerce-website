@@ -1,0 +1,62 @@
+ body 
+{
+
+    background-image: url(./img/log.jpg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    /* background-position-y: 100%;
+    background-position-x: 100%; */
+    font-family: Arial, sans-serif;
+     /* background-color: #eaefd3;  */
+}
+
+.login-form {
+    width: 400px;
+    margin: 40px auto;
+    padding: 20px;
+    background: transparent;
+    backdrop-filter: blur(70px);
+    border: 1px solid #505168;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+
+}
+
+.login-form input[type="text"],.login-form input[type="password"] {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 20px;
+    border: 1px solid #505168;
+    border-radius: 5px;
+    background: transparent;
+}
+
+.login-form input[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    background-color: #505168;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.login-form input[type="submit"]:hover {
+    background-color: #505168;
+}
+
+.signup-link {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.signup-link a {
+    color: #505168;
+    text-decoration: none;
+}
+
+.signup-link a:hover {
+    color: #505168;
+
+}

@@ -1,0 +1,79 @@
+/* @media only screen and (min-width: 400px){ */
+body {
+    font-family: Arial, sans-serif;
+    background-image: url(./img/log.jpg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    /* background-color: #eaefd3; */
+}
+/* } */
+
+.signup-form {
+    width: 300px;
+    margin: 40px auto;
+    padding: 20px;
+    background: transparent;
+    backdrop-filter: blur(70px);
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.signup-form input[type="text"],.signup-form input[type="email"],.signup-form input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #505168;
+    border-radius: 5px;
+    background-color: transparent;
+    
+}
+
+
+.signup-form input[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    background-color: #B3C0A4;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    
+}
+
+.signup-form input[type="submit"]:hover {
+    background-color: #505168;
+    margin-right: 10px;
+}
+
+.login-link {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.login-link a {
+    color: #4CAF50;
+    text-decoration: none;
+}
+
+.login-link a:hover {
+    color: #3e8e41;
+}
+.signup-form input[type="tel"],.signup-form input[type="email"],.signup-form input[type="password"] {
+    width: 50px;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #505168;
+    border-radius: 5px;
+    background-color: transparent;
+
+}
+.signup-form input[type="tel"],.signup-form input[type="email"],.signup-form input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #505168;
+    border-radius: 5px;
+    background-color: transparent;
+}
